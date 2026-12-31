@@ -84,27 +84,6 @@
 </table>
 
 ---
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=devanshsrajput&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157361908%3Fu%3D44a25a86ca9e9aa35b78e2d153af122cc0f89180%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=devanshsrajput&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157361908%3Fu%3D44a25a86ca9e9aa35b78e2d153af122cc0f89180%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Devansh Singh Rajput technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>62% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>13% of public code</sub></td>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>11% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>6% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
-
----
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=devanshsrajput&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/pet-device?username=devanshsrajput&mode=dark&v=2026-11-11" width="100%" alt="Devansh Singh Rajput's code pet" />
@@ -113,6 +92,18 @@
 <sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
 <table width="100%">
+
+<h2>Technical toolkit</h2>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=devanshsrajput&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=devanshsrajput&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, TypeScript, HTML, Java, JavaScript, CSS" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=devanshsrajput&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=devanshsrajput&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
 <tr>
 <td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Building in ML systems, autonomous agents, or edge inference — always down to collaborate on hard problems.</p></td>
 <td width="38%" valign="middle" align="right"><a href="https://github.com/DevanshSrajput">GitHub</a><br /><a href="https://devanshsingh.dev">devanshsingh.dev</a><br /><a href="https://www.linkedin.com/in/devansh-singh9/">LinkedIn</a></td>
