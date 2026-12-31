@@ -105,17 +105,12 @@
 </table>
 
 ---
-
-<h2>Consistency signal</h2>
-
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=devanshsrajput&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157361908%3Fu%3D44a25a86ca9e9aa35b78e2d153af122cc0f89180%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=devanshsrajput&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157361908%3Fu%3D44a25a86ca9e9aa35b78e2d153af122cc0f89180%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Devansh Singh Rajput contribution activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=devanshsrajput&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=devanshsrajput&mode=dark&v=2026-11-11" width="100%" alt="Devansh Singh Rajput's code pet" />
 </picture>
-</p>
 
-<hr />
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
 <table width="100%">
 <tr>
