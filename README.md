@@ -30,25 +30,12 @@
 
 ---
 
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>57</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>47</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>1,324</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>18</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=devanshsrajput&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157361908%3Fu%3D44a25a86ca9e9aa35b78e2d153af122cc0f89180%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=devanshsrajput&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157361908%3Fu%3D44a25a86ca9e9aa35b78e2d153af122cc0f89180%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Devansh Singh Rajput GitHub proof metrics" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=devanshsrajput&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=devanshsrajput&mode=dark&v=2026-11-11" width="100%" alt="Devansh Singh Rajput's repositories as a metro map, one line per language" />
 </picture>
-</p>
 
----
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
 <h2>Selected work <sub>(ranked by ML engineering difficulty)</sub></h2>
 
